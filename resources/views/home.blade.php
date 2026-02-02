@@ -1,5 +1,6 @@
 @extends("layouts.app")
  <!--Main Slider Start-->
+
  @section("content")
         <section class="main-slider">
             <div class="swiper-container thm-swiper__slider" data-swiper-options='{"slidesPerView": 1, "loop": true,
@@ -20,7 +21,7 @@
 
                     <div class="swiper-slide">
                         <div class="image-layer"
-                            style="background-image: url('{{ asset('assets/images/backgrounds/main-slider-1-1.jpg') }}');"></div>
+                            style="background-image: url('{{ asset('assets/images/backgrounds/facial care.jpg') }}');"></div>
                         <!-- /.image-layer -->
 
                         <div class="container">
@@ -28,12 +29,36 @@
                                 <div class="col-xl-12">
                                     <div class="main-slider__content">
                                         <div class="main-slider__icon">
-                                            <img src="{{ asset('assets/images/icon/main-slider-icon-1.png') }}" alt="">
+                                            <img src="{{ asset('assets/public/assets/images/backgrounds/home pc2.jpg') }}" alt="">
                                         </div>
-                                        <p class="main-slider__sub-title">ideal place to unwind</p>
-                                        <h2 class="main-slider__title">Spa Beauty</h2>
+                                        <p class="main-slider__sub-title">Beauty place to refresh</p>
+                                        <h2 class="main-slider__title">Sally Beauty</h2>
+
                                         <div class="main-slider__btn-box">
-                                            <a href="services.html" class="thm-btn main-slider__btn">Discover more</a>
+                                            <a href="{{ url('/services') }}" class="thm-btn main-slider__btn">Discover more</a>
+                                                                                           </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="image-layer"
+                            style="background-image: url('{{ asset('assets/images/backgrounds/home3.avif') }}');"></div>
+                        <!-- /.image-layer -->
+
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-xl-12">
+                                    <div class="main-slider__content">
+                                        <div class="main-slider__icon">
+                                            <img src="#" alt="">
+                                        </div>
+                                        <p class="main-slider__sub-title">Beauty place to refresh</p>
+                                        <h2 class="main-slider__title">Sally Beauty</h2>
+                                        <div class="main-slider__btn-box">
+                                            <a href="{{ url('/services') }}" class="thm-btn main-slider__btn">Discover more</a>
                                         </div>
                                     </div>
                                 </div>
@@ -43,7 +68,7 @@
 
                     <div class="swiper-slide">
                         <div class="image-layer"
-                            style="background-image: url('{{ asset('assets/images/backgrounds/main-slider-1-2.jpg') }}');"></div>
+                            style="background-image: url('{{ asset('assets/images/backgrounds/facial care.jpg') }}');"></div>
                         <!-- /.image-layer -->
 
                         <div class="container">
@@ -53,33 +78,10 @@
                                         <div class="main-slider__icon">
                                             <img src="{{ asset('assets/images/icon/main-slider-icon-1.png') }}" alt="">
                                         </div>
-                                        <p class="main-slider__sub-title">ideal place to unwind</p>
-                                        <h2 class="main-slider__title">Spa Beauty</h2>
+                                        <p class="main-slider__sub-title">Beauty place to refresh</p>
+                                        <h2 class="main-slider__title">Sally Beauty</h2>
                                         <div class="main-slider__btn-box">
-                                            <a href="services.html" class="thm-btn main-slider__btn">Discover more</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <div class="image-layer"
-                            style="background-image: url('{{ asset('assets/images/backgrounds/main-slider-1-3.jpg') }}');"></div>
-                        <!-- /.image-layer -->
-
-                        <div class="container">
-                            <div class="row">
-                                <div class="col-xl-12">
-                                    <div class="main-slider__content">
-                                        <div class="main-slider__icon">
-                                            <img src="{{ asset('assets/images/icon/main-slider-icon-1.png') }}" alt="">
-                                        </div>
-                                        <p class="main-slider__sub-title">ideal place to unwind</p>
-                                        <h2 class="main-slider__title">Spa Beauty</h2>
-                                        <div class="main-slider__btn-box">
-                                            <a href="services.html" class="thm-btn main-slider__btn">Discover more</a>
+                                            <a href="{{ url('/services') }}" class="thm-btn main-slider__btn">Discover more</a>
                                         </div>
                                     </div>
                                 </div>
@@ -107,7 +109,7 @@
                             <div class="welcome-one__img-box wow slideInLeft" data-wow-delay="100ms"
                                 data-wow-duration="2500ms">
                                 <div class="welcome-one__img">
-                                    <img src="{{ asset('assets/images/resources/welcome-one-img-1.jpg') }}" alt="">
+                                    <img src="{{ asset('assets/images/backgrounds/home4.webp') }}" alt="">
                                     <div class="welcome-one__shape-1 float-bob-y">
                                         <img src="{{ asset('assets/images/shapes/welcome-one-shape-1.png') }}" alt="">
                                     </div>
@@ -122,9 +124,7 @@
                                 <h2 class="section-title__title">Welcome to the
                                     <br>  Sally Beauty & Spa Center</h2>
                             </div>
-                            <p class="welcome-one__text">There are many variations of passages of Lorem Ipsum available,
-                                but the majority have suffered alteration simply free text in some form, by injected
-                                humour.</p>
+                            <p class="welcome-one__text">There are many beauty salon in town, but us we will give you the luxury service</p>
                             <ul class="welcome-one__points list-unstyled">
                                 <li>
                                     <div class="icon">
@@ -132,8 +132,7 @@
                                     </div>
                                     <div class="text">
                                         <h3>Special Offers</h3>
-                                        <p>Duo ea homero sense
-                                            fugit quando</p>
+                                        <p>Manicure and Pedicure</p>
                                     </div>
                                 </li>
                                 <li>
@@ -142,13 +141,12 @@
                                     </div>
                                     <div class="text">
                                         <h3>Special Offers</h3>
-                                        <p>Duo ea homero sense
-                                            fugit quando</p>
+                                        <p>hair bleaching </p>
                                     </div>
                                 </li>
                             </ul>
                             <div class="welcome-one__btn-box">
-                                <a href="services.html" class="welcome-one__btn thm-btn">Discover more</a>
+                                <a href="{{ url('/services') }}" class="welcome-one__btn thm-btn">Discover more</a>
                             </div>
                         </div>
                     </div>
@@ -170,24 +168,23 @@
                         <div class="services-one__single">
                             <div class="services-one__single-inner">
                                 <div class="services-one__shape-1">
-                                    <img src="{{ asset('assets/images/shapes/services-one-shape-1.png') }}" alt="">
+                                    <img src="{{ asset('assets/public/assets/images/backgrounds/home4.webp') }}" alt="">
                                 </div>
                                 <div class="services-one__shape-2">
                                     <img src="{{ asset('assets/images/shapes/services-one-shape-2.png') }}" alt="">
                                 </div>
                                 <div class="services-one__img-box">
                                     <div class="services-one__img">
-                                        <img src="{{ asset('assets/images/services/services-1-1.jpg') }}" alt="">
+                                        <img src="{{ asset('assets/images/backgrounds/home44.jpg') }}" alt="">
                                     </div>
                                     <div class="services-one__icon">
                                         <span class="icon-facial-mask"></span>
                                     </div>
                                 </div>
                                 <h3 class="services-one__title"><a href="spa-facials.html">Facial Care</a></h3>
-                                <p class="services-one__text">I was impresed by the moling services, not lorem ipsum is
-                                    simply free text.</p>
+                                <p class="services-one__text">Restore your skin's natural glow with our luxury spa facials. Using organic, and hydrate your skin.</p>
                                 <div class="services-one__btn-box">
-                                    <a href="spa-facials.html" class="services-one__btn">Book now<i
+                                    <a href="{{ url('/contact') }}" class="services-one__btn">Book now<i
                                             class="icon-right-arrow"></i></a>
                                 </div>
                             </div>
@@ -199,24 +196,23 @@
                         <div class="services-one__single">
                             <div class="services-one__single-inner">
                                 <div class="services-one__shape-1">
-                                    <img src="{{ asset('assets/images/shapes/services-one-shape-1.png') }}" alt="">
+                                    <img src="#" alt="">
                                 </div>
                                 <div class="services-one__shape-2">
-                                    <img src="{{ asset('assets/images/shapes/services-one-shape-2.png') }}" alt="">
+                                    <img src="#" alt="">
                                 </div>
                                 <div class="services-one__img-box">
                                     <div class="services-one__img">
-                                        <img src="{{ asset('assets/images/services/services-1-2.jpg') }}" alt="">
+                                        <img src="{{ asset('assets/images/backgrounds/home7.webp') }}" alt="">
                                     </div>
                                     <div class="services-one__icon">
                                         <span class="icon-massage"></span>
                                     </div>
                                 </div>
                                 <h3 class="services-one__title"><a href="massages.html">Massages</a></h3>
-                                <p class="services-one__text">I was impresed by the moling services, not lorem ipsum is
-                                    simply free text.</p>
+                                <p class="services-one__text">Escape the stress of daily life with our expert massage therapies, and promote deep relaxation.</p>
                                 <div class="services-one__btn-box">
-                                    <a href="massages.html" class="services-one__btn">Book now<i
+                                    <a href="{{ url('/contact') }}" class="services-one__btn">Book now<i
                                             class="icon-right-arrow"></i></a>
                                 </div>
                             </div>
@@ -235,17 +231,16 @@
                                 </div>
                                 <div class="services-one__img-box">
                                     <div class="services-one__img">
-                                        <img src="{{ asset('assets/images/services/services-1-3.jpg') }}" alt="">
+                                        <img src="{{ asset('assets/images/backgrounds/44.jpg') }}" alt="">
                                     </div>
                                     <div class="services-one__icon">
                                         <span class="icon-lotus"></span>
                                     </div>
                                 </div>
                                 <h3 class="services-one__title"><a href="hydro-therapy.html">Hydro Therapy</a></h3>
-                                <p class="services-one__text">I was impresed by the moling services, not lorem ipsum is
-                                    simply free text.</p>
+                                <p class="services-one__text">Experience the healing power of water with our Hydro Therapy treatments.</p>
                                 <div class="services-one__btn-box">
-                                    <a href="hydro-therapy.html" class="services-one__btn">Book now<i
+                                    <a href="{{ url('/contact') }}" class="services-one__btn">Book now<i
                                             class="icon-right-arrow"></i></a>
                                 </div>
                             </div>
@@ -260,7 +255,7 @@
         <!--Video One Start-->
         <section class="video-one">
             <div class="video-one__bg jarallax" data-jarallax data-speed="0.2" data-imgPosition="50% 0%"
-                style="background-image: url('{{ asset('assets/images/backgrounds/video-one-bg.jpg') }}');"></div>
+                style="background-image: url('{{ asset('assets/images/backgrounds/hydro6.jpg') }}');"></div>
             <div class="container">
                 <div class="row">
                     <div class="col-xl-6 col-lg-6">
@@ -268,15 +263,12 @@
                             <div class="section-title text-left">
                                 <span class="section-title__tagline">What else we do</span>
                                 <h2 class="section-title__title">Get An Incredible Spa
-                                    Experience with Mellis
+                                    Experience with sally
                                     Spa Center</h2>
                             </div>
                             <div class="video-one__video-link">
-                                <a href="https://www.youtube.com/watch?v=Get7rqXYrbQ" class="video-popup">
-                                    <div class="video-one__video-icon">
-                                        <span class="fa fa-play"></span>
-                                        <i class="ripple"></i>
-                                    </div>
+                                <a href="#">
+
                                 </a>
                             </div>
                         </div>
@@ -288,7 +280,7 @@
                                     <div class="icon">
                                         <span class="fa fa-check"></span>
                                     </div>
-                                    <p class="text">Aroma Therapy</p>
+                                    <p class="text">special  Therapy</p>
                                 </li>
                                 <li>
                                     <div class="icon">
@@ -300,7 +292,7 @@
                                     <div class="icon">
                                         <span class="fa fa-check"></span>
                                     </div>
-                                    <p class="text">Geothermal Spa</p>
+                                    <p class="text"> Body Treatment</p>
                                 </li>
                                 <li>
                                     <div class="icon">
@@ -312,12 +304,7 @@
                                     <div class="icon">
                                         <span class="fa fa-check"></span>
                                     </div>
-                                    <p class="text">Body Wrap</p>
-                                </li>
-                                <li>
-                                    <div class="icon">
-                                        <span class="fa fa-check"></span>
-                                    </div>
+
                                     <p class="text">Hand & Feet</p>
                                 </li>
                             </ul>
@@ -334,18 +321,8 @@
                                     </div>
                                     <p class="text">Hydro Therapy</p>
                                 </li>
-                                <li>
-                                    <div class="icon">
-                                        <span class="fa fa-check"></span>
-                                    </div>
-                                    <p class="text">Hot Stone</p>
-                                </li>
-                                <li>
-                                    <div class="icon">
-                                        <span class="fa fa-check"></span>
-                                    </div>
-                                    <p class="text">Spring Water</p>
-                                </li>
+
+
                                 <li>
                                     <div class="icon">
                                         <span class="fa fa-check"></span>
@@ -375,7 +352,7 @@
                             </div>
                             <div class="counter-one__content-box">
                                 <div class="counter-one__count-box">
-                                    <h3 class="odometer" data-count="23">00</h3>
+                                    <h3 class="odometer" data-count="1">00</h3>
                                 </div>
                                 <p class="counter-one__text">Years Experience</p>
                             </div>
@@ -383,16 +360,16 @@
                     </div>
                     <!--Counter One Single End-->
                     <!--Counter One Single Start-->
-                    <div class="col-xl-3 col-lg-6 col-md-6">
+                    <!-- <div class="col-xl-3 col-lg-6 col-md-6">
                         <div class="counter-one__single counter-one__single-2">
                             <div class="counter-one__icon">
                                 <span class="icon-lotus-1"></span>
                             </div>
                             <div class="counter-one__content-box">
                                 <div class="counter-one__count-box">
-                                    <h3 class="odometer" data-count="860">00</h3>
+                                    <h3 class="odometer" data-count="20">00</h3>
                                 </div>
-                                <p class="counter-one__text">Wellness & Spa</p>
+                                <p class="counter-one__text">Sally & Spa</p>
                             </div>
                         </div>
                     </div>
@@ -405,7 +382,7 @@
                             </div>
                             <div class="counter-one__content-box">
                                 <div class="counter-one__count-box">
-                                    <h3 class="odometer" data-count="30">00</h3>
+                                    <h3 class="odometer" data-count="14">00</h3>
                                 </div>
                                 <p class="counter-one__text">Herbal Treatment</p>
                             </div>
@@ -420,7 +397,7 @@
                             </div>
                             <div class="counter-one__content-box">
                                 <div class="counter-one__count-box">
-                                    <h3 class="odometer" data-count="980">00</h3>
+                                    <h3 class="odometer" data-count="50">20</h3>
                                 </div>
                                 <p class="counter-one__text">Happy Clients</p>
                             </div>
@@ -447,14 +424,12 @@
                             <div class="process-one__single">
                                 <div class="process-one__img-box">
                                     <div class="process-one__img">
-                                        <img src="{{ asset('assets/images/resources/process-1-1.jpg') }}" alt="">
+                                        <img src="{{ asset('assets/images/backgrounds/home pc2.jpg') }}" alt="">
                                     </div>
                                     <div class="process-one__count"></div>
                                 </div>
                                 <h3 class="process-one__title"><a href="services.html">Meeting</a></h3>
-                                <p class="process-one__text">Lorem ipsum dolor sit amet, consectetur notted adipisicing
-                                    elit
-                                    sed do eiusmod.</p>
+                                <p class="process-one__text">sally beauty spa we're doing meeting with our clients.</p>
                             </div>
                         </div>
                         <!--Process One Single End-->
@@ -463,14 +438,12 @@
                             <div class="process-one__single">
                                 <div class="process-one__img-box">
                                     <div class="process-one__img">
-                                        <img src="{{ asset('assets/images/resources/process-1-2.jpg') }}" alt="">
+                                        <img src="{{ asset('assets/images/backgrounds/body1.jpg') }}" alt="">
                                     </div>
                                     <div class="process-one__count"></div>
                                 </div>
                                 <h3 class="process-one__title"><a href="services.html">Treatment</a></h3>
-                                <p class="process-one__text">Lorem ipsum dolor sit amet, consectetur notted adipisicing
-                                    elit
-                                    sed do eiusmod.</p>
+                                <p class="process-one__text">after meeting we're going to treat our clients according to their skin types and their favorite products.</p>
                             </div>
                         </div>
                         <!--Process One Single End-->
@@ -479,14 +452,12 @@
                             <div class="process-one__single">
                                 <div class="process-one__img-box">
                                     <div class="process-one__img">
-                                        <img src="{{ asset('assets/images/resources/process-1-3.jpg') }}" alt="">
+                                        <img src="{{ asset('assets/images/backgrounds/home3.avif') }}" alt="">
                                     </div>
                                     <div class="process-one__count"></div>
                                 </div>
                                 <h3 class="process-one__title"><a href="services.html">Finalizing</a></h3>
-                                <p class="process-one__text">Lorem ipsum dolor sit amet, consectetur notted adipisicing
-                                    elit
-                                    sed do eiusmod.</p>
+                                <p class="process-one__text">finally we conclude the treatment and provide a relaxing experience for our clients.</p>
                             </div>
                         </div>
                         <!--Process One Single End-->
@@ -502,7 +473,7 @@
                 <div class="testimonial-one__bg"
                     style="background-image: url('{{ asset('assets/images/backgrounds/testimonial-one-bg.jpg') }}');"></div>
             </div>
-            <div class="container">
+          <!--  <div class="container">
                 <div class="testimonial-one__top">
                     <div class="row">
                         <div class="col-xl-6 col-lg-6">
@@ -516,10 +487,7 @@
                         </div>
                         <div class="col-xl-6 col-lg-6">
                             <div class="testimonial-one__right">
-                                <p class="testimonial-one__text">There are many variations of passages of available but
-                                    the
-                                    majority have suffered in form, by injected words which don't look. There are many
-                                    variations of passages.</p>
+                                <p class="testimonial-one__text">At Sally Beauty salon, we're what everyone talking about- because our clients are always at the center of everthing we do.</p>
                             </div>
                         </div>
                     </div>
@@ -549,111 +517,13 @@
                             }
                         }
                     }'>
-                        <!--Testimonial One Single Start-->
-                        <div class="item">
-                            <div class="testimonial-one__single">
-                                <div class="testimonial-one__icon-quote">
-                                    <img src="{{ asset('assets/images/icon/icon-quote.png') }}" alt="">
-                                </div>
-                                <div class="testimonial-one__single-inner">
-                                    <div class="testimonial-one__rating">
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                    </div>
-                                    <p class="testimonial-one__text-2">I was very impresed by the avivon service, lorem
-                                        ipsum is simply free text used by copytyping.</p>
-                                    <div class="testimonial-one__client-info">
-                                        <div class="testimonial-one__client-img">
-                                            <img src="{{ asset('assets/images/testimonial/testimonial-1-1.jpg') }}" alt="">
-                                        </div>
-                                        <div class="testimonial-one__content">
-                                            <h3 class="testimonial-one__client-name">Edna Marxten</h3>
-                                            <p class="testimonial-one__client-sub-title">Customer</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Testimonial One Single End-->
-                        <!--Testimonial One Single Start-->
-                        <div class="item">
-                            <div class="testimonial-one__single">
-                                <div class="testimonial-one__icon-quote">
-                                    <img src="{{ asset('assets/images/icon/icon-quote.png') }}" alt="">
-                                </div>
-                                <div class="testimonial-one__single-inner">
-                                    <div class="testimonial-one__rating">
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                    </div>
-                                    <p class="testimonial-one__text-2">I was very impresed by the avivon service, lorem
-                                        ipsum is simply free text used by copytyping.</p>
-                                    <div class="testimonial-one__client-info">
-                                        <div class="testimonial-one__client-img">
-                                            <img src="{{ asset('assets/images/testimonial/testimonial-1-2.jpg') }}" alt="">
-                                        </div>
-                                        <div class="testimonial-one__content">
-                                            <h3 class="testimonial-one__client-name">Mike Hardson</h3>
-                                            <p class="testimonial-one__client-sub-title">Customer</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Testimonial One Single End-->
-                        <!--Testimonial One Single Start-->
-                        <div class="item">
-                            <div class="testimonial-one__single">
-                                <div class="testimonial-one__icon-quote">
-                                    <img src="{{ asset('assets/images/icon/icon-quote.png') }}" alt="">
-                                </div>
-                                <div class="testimonial-one__single-inner">
-                                    <div class="testimonial-one__rating">
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                        <span class="fa fa-star"></span>
-                                    </div>
-                                    <p class="testimonial-one__text-2">I was very impresed by the avivon service, lorem
-                                        ipsum is simply free text used by copytyping.</p>
-                                    <div class="testimonial-one__client-info">
-                                        <div class="testimonial-one__client-img">
-                                            <img src="{{ asset('assets/images/testimonial/testimonial-1-3.jpg') }}" alt="">
-                                        </div>
-                                        <div class="testimonial-one__content">
-                                            <h3 class="testimonial-one__client-name">Jessica Brown</h3>
-                                            <p class="testimonial-one__client-sub-title">Customer</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!--Testimonial One Single End-->
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!--Testimonial One End-->
 
-        <!--Instagram Start-->
-        <section class="instagram">
-            <div class="container">
-                <div class="instagram__title">
-                    <h3>Follow mollis on Instagram</h3>
-                </div>
-                <div class="row">
+                    <!--Instagram Single End-->
                     <!--Instagram Single Start-->
                     <div class="col-xl-2 col-lg-4 col-md-6">
                         <div class="instagram__single">
                             <div class="instagram__img">
-                                <img src="{{ asset('assets/images/resources/instagram-1-1.jpg') }}" alt="">
+                                <img src="#" alt="">
                                 <div class="instagram__img-icon">
                                     <a href="#"><span class="fab fa-instagram"></span></a>
                                 </div>
@@ -665,7 +535,7 @@
                     <div class="col-xl-2 col-lg-4 col-md-6">
                         <div class="instagram__single">
                             <div class="instagram__img">
-                                <img src="{{ asset('assets/images/resources/instagram-1-2.jpg') }}" alt="">
+                                <img src="#" alt="">
                                 <div class="instagram__img-icon">
                                     <a href="#"><span class="fab fa-instagram"></span></a>
                                 </div>
@@ -677,7 +547,7 @@
                     <div class="col-xl-2 col-lg-4 col-md-6">
                         <div class="instagram__single">
                             <div class="instagram__img">
-                                <img src="{{ asset('assets/images/resources/instagram-1-3.jpg') }}" alt="">
+                                <img src="#" alt="">
                                 <div class="instagram__img-icon">
                                     <a href="#"><span class="fab fa-instagram"></span></a>
                                 </div>
@@ -689,31 +559,7 @@
                     <div class="col-xl-2 col-lg-4 col-md-6">
                         <div class="instagram__single">
                             <div class="instagram__img">
-                                <img src="{{ asset('assets/images/resources/instagram-1-4.jpg') }}" alt="">
-                                <div class="instagram__img-icon">
-                                    <a href="#"><span class="fab fa-instagram"></span></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--Instagram Single End-->
-                    <!--Instagram Single Start-->
-                    <div class="col-xl-2 col-lg-4 col-md-6">
-                        <div class="instagram__single">
-                            <div class="instagram__img">
-                                <img src="{{ asset('assets/images/resources/instagram-1-5.jpg') }}" alt="">
-                                <div class="instagram__img-icon">
-                                    <a href="#"><span class="fab fa-instagram"></span></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--Instagram Single End-->
-                    <!--Instagram Single Start-->
-                    <div class="col-xl-2 col-lg-4 col-md-6">
-                        <div class="instagram__single">
-                            <div class="instagram__img">
-                                <img src="{{ asset('assets/images/resources/instagram-1-6.jpg') }}" alt="">
+                                <img src="#" alt="">
                                 <div class="instagram__img-icon">
                                     <a href="#"><span class="fab fa-instagram"></span></a>
                                 </div>
@@ -729,7 +575,7 @@
         <!--Spa Center Start-->
         <section class="spa-center">
             <div class="spa-center__bg jarallax" data-jarallax data-speed="0.2" data-imgPosition="50% 0%"
-                style="background-image: url('{{ asset('assets/images/backgrounds/spa-center-bg.jpg') }}');">
+                style="background-image: url('{{ asset('assets/images/backgrounds/home5.jpg') }}');">
             </div>
             <div class="spa-center__inner">
                 <div class="container">
@@ -737,10 +583,10 @@
                         <div class="spa-center__img">
                             <img src="{{ asset('assets/images/resources/spa-center-img-1.png') }}" alt="">
                         </div>
-                        <h3 class="spa-center__title">Our Spa Center is the
+                        <h3 class="spa-center__title">Our Salon & Spa center is the
                             <br> True Splendor</h3>
                         <div class="spa-center__btn-box">
-                            <a href="contact.html" class="thm-btn spa-center__btn">book now</a>
+                            <a href="{{ url('/contact') }}" class="thm-btn spa-center__btn">book now</a>
                         </div>
                     </div>
                 </div>
@@ -749,7 +595,7 @@
         <!--Spa Center End-->
 
         <!--Google Map Start-->
-        <section class="google-map">
+       <!-- <section class="google-map">
             <div class="container">
                 <div class="google-map__inner">
                     <iframe
@@ -782,7 +628,7 @@
         <!--Google Map End-->
 
         <!--Blog One Start-->
-        <section class="blog-one">
+       <!-- <section class="blog-one">
             <div class="container">
                 <div class="section-title text-center">
                     <span class="section-title__tagline">Blog Posts</span>
@@ -790,7 +636,7 @@
                 </div>
                 <div class="row">
                     <!--Blog One Single Start-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="100ms">
+                   <!-- <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="100ms">
                         <div class="blog-one__single">
                             <div class="blog-one__img">
                                 <img src="{{ asset('assets/images/blog/blog-1-1.jpg') }}" alt="">
@@ -819,7 +665,7 @@
                     </div>
                     <!--Blog One Single End-->
                     <!--Blog One Single Start-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="200ms">
+                   <!-- <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="200ms">
                         <div class="blog-one__single">
                             <div class="blog-one__img">
                                 <img src="{{ asset('assets/images/blog/blog-1-2.jpg') }}" alt="">
@@ -848,7 +694,7 @@
                     </div>
                     <!--Blog One Single End-->
                     <!--Blog One Single Start-->
-                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="300ms">
+                   <!-- <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="300ms">
                         <div class="blog-one__single">
                             <div class="blog-one__img">
                                 <img src="{{ asset('assets/images/blog/blog-1-3.jpg') }}" alt="">
@@ -882,9 +728,9 @@
         <!--Blog One End-->
 
         <!--Brand One Start-->
-        <section class="brand-one">
+       <!-- <section class="brand-one">
             <div class="brand-one__shape-1 float-bob-x">
-                <img src="{{ asset('assets/images/shapes/brand-one-shape-1.png') }}" alt="">
+                <img src="#" alt="">
             </div>
             <div class="container">
                 <div class="thm-swiper__slider swiper-container" data-swiper-options='{"spaceBetween": 100,
@@ -925,7 +771,7 @@
                         <div class="swiper-slide">
                             <img src="{{ asset('assets/images/brand/brand-1-1.png') }}" alt="">
                         </div><!-- /.swiper-slide -->
-                        <div class="swiper-slide">
+                       < <div class="swiper-slide">
                             <img src="{{ asset('assets/images/brand/brand-1-2.png') }}" alt="">
                         </div><!-- /.swiper-slide -->
                         <div class="swiper-slide">

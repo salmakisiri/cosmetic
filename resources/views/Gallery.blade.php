@@ -10,9 +10,9 @@
                     <div class="col-xl-3 col-lg-6 col-md-6">
                         <div class="gallery-page__single">
                             <div class="gallery-page__img">
-                                <img src="assets/images/gallery/gallery-page-1-1.jpg" alt="">
+                                <img src="{{ asset('assets/images/backgrounds/home5.jpg') }}" alt="">
                                 <div class="gallery-page__icon">
-                                    <a class="img-popup" href="assets/images/gallery/gallery-page-1-1.jpg"><span
+                                    <a class="img-popup" href="{{ asset('assets/images/backgrounds/home4.webp') }}"><span
                                             class="fa fa-plus"></span></a>
                                 </div>
                             </div>
@@ -23,9 +23,9 @@
                     <div class="col-xl-3 col-lg-6 col-md-6">
                         <div class="gallery-page__single">
                             <div class="gallery-page__img">
-                                <img src="assets/images/gallery/gallery-page-1-2.jpg" alt="">
+                                <img src="{{ asset('assets/images/backgrounds/home4.webp') }}" alt="">
                                 <div class="gallery-page__icon">
-                                    <a class="img-popup" href="assets/images/gallery/gallery-page-1-2.jpg"><span
+                                    <a class="img-popup" href="{{ asset('assets/images/gallery/gallery-page-1-2.jpg') }}"><span
                                             class="fa fa-plus"></span></a>
                                 </div>
                             </div>
@@ -36,9 +36,9 @@
                     <div class="col-xl-3 col-lg-6 col-md-6">
                         <div class="gallery-page__single">
                             <div class="gallery-page__img">
-                                <img src="assets/images/gallery/gallery-page-1-3.jpg" alt="">
+                                <img src="{{ asset('assets/images/backgrounds/44.jpg') }}" alt="">
                                 <div class="gallery-page__icon">
-                                    <a class="img-popup" href="assets/images/gallery/gallery-page-1-3.jpg"><span
+                                    <a class="img-popup" href="{{ asset('assets/images/gallery/gallery-page-1-3.jpg') }}"><span
                                             class="fa fa-plus"></span></a>
                                 </div>
                             </div>
@@ -49,9 +49,9 @@
                     <div class="col-xl-3 col-lg-6 col-md-6">
                         <div class="gallery-page__single">
                             <div class="gallery-page__img">
-                                <img src="assets/images/gallery/gallery-page-1-4.jpg" alt="">
+                                <img src="{{ asset('assets/images/backgrounds/32.webp') }}" alt="">
                                 <div class="gallery-page__icon">
-                                    <a class="img-popup" href="assets/images/gallery/gallery-page-1-4.jpg"><span
+                                    <a class="img-popup" href="{{ asset('assets/images/backgrounds/32.webp') }}"><span
                                             class="fa fa-plus"></span></a>
                                 </div>
                             </div>
@@ -62,9 +62,9 @@
                     <div class="col-xl-3 col-lg-6 col-md-6">
                         <div class="gallery-page__single">
                             <div class="gallery-page__img">
-                                <img src="assets/images/gallery/gallery-page-1-5.jpg" alt="">
+                                <img src="{{ asset('assets/images/backgrounds/body1.jpg') }}" alt="">
                                 <div class="gallery-page__icon">
-                                    <a class="img-popup" href="assets/images/gallery/gallery-page-1-5.jpg"><span
+                                    <a class="img-popup" href="{{ asset('assets/images/backgrounds/body1.jpg') }}"><span
                                             class="fa fa-plus"></span></a>
                                 </div>
                             </div>
@@ -75,9 +75,9 @@
                     <div class="col-xl-3 col-lg-6 col-md-6">
                         <div class="gallery-page__single">
                             <div class="gallery-page__img">
-                                <img src="assets/images/gallery/gallery-page-1-6.jpg" alt="">
+                                <img src="{{ asset('assets/images/backgrounds/home3.avif') }}" alt="">
                                 <div class="gallery-page__icon">
-                                    <a class="img-popup" href="assets/images/gallery/gallery-page-1-6.jpg"><span
+                                    <a class="img-popup" href="{{ asset('assets/images/backgrounds/home3.avif') }}"><span
                                             class="fa fa-plus"></span></a>
                                 </div>
                             </div>
@@ -88,9 +88,9 @@
                     <div class="col-xl-3 col-lg-6 col-md-6">
                         <div class="gallery-page__single">
                             <div class="gallery-page__img">
-                                <img src="assets/images/gallery/gallery-page-1-7.jpg" alt="">
+                                <img src="{{ asset('assets/images/backgrounds/logo.jpg') }}" alt="">
                                 <div class="gallery-page__icon">
-                                    <a class="img-popup" href="assets/images/gallery/gallery-page-1-7.jpg"><span
+                                    <a class="img-popup" href="{{ asset('assets/images/backgrounds/logo.jpg') }}"><span
                                             class="fa fa-plus"></span></a>
                                 </div>
                             </div>
@@ -101,9 +101,9 @@
                     <div class="col-xl-3 col-lg-6 col-md-6">
                         <div class="gallery-page__single">
                             <div class="gallery-page__img">
-                                <img src="assets/images/gallery/gallery-page-1-10.jpg" alt="">
+                                <img src="{{ asset('assets/images/backgrounds/home7.webp') }}" alt="">
                                 <div class="gallery-page__icon">
-                                    <a class="img-popup" href="assets/images/gallery/gallery-page-1-10.jpg"><span
+                                    <a class="img-popup" href="{{ asset('assets/images/backgrounds/home7.webp') }}"><span
                                             class="fa fa-plus"></span></a>
                                 </div>
                             </div>
@@ -114,9 +114,9 @@
                     <div class="col-xl-3 col-lg-6 col-md-6">
                         <div class="gallery-page__single">
                             <div class="gallery-page__img">
-                                <img src="assets/images/gallery/gallery-page-1-8.jpg" alt="">
+                                <img src="{{ asset('assets/images/backgrounds/hydro6.jpg') }}" alt="">
                                 <div class="gallery-page__icon">
-                                    <a class="img-popup" href="assets/images/gallery/gallery-page-1-8.jpg"><span
+                                    <a class="img-popup" href="{{ asset('assets/images/backgrounds/hydro6.jpg') }}"><span
                                             class="fa fa-plus"></span></a>
                                 </div>
                             </div>
@@ -127,9 +127,9 @@
                     <div class="col-xl-6 col-lg-6 col-md-6">
                         <div class="gallery-page__single">
                             <div class="gallery-page__img">
-                                <img src="assets/images/gallery/gallery-page-1-9.jpg" alt="">
+                                <img src="{{ asset('assets/images/backgrounds/home44.jpg') }}" alt="">
                                 <div class="gallery-page__icon">
-                                    <a class="img-popup" href="assets/images/gallery/gallery-page-1-9.jpg"><span
+                                    <a class="img-popup" href="{{ asset('assets/images/backgrounds/home44.jpg') }}"><span
                                             class="fa fa-plus"></span></a>
                                 </div>
                             </div>

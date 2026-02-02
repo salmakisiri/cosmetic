@@ -13,8 +13,8 @@
                         <div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="100ms">
                             <div class="footer-widget__column footer-widget__contact-box">
                                 <div class="footer-widget__contact">
-                                    <a href="mailto:needhelp@company.com">needhelp@company.com</a>
-                                    <a href="tel:9288006930">+ 92 ( 8800 ) 6930</a>
+                                    <a href="mailto:sallybeauty@gmail.com">sallybeauty@gmail.com</a>
+                                    <a href="tel:9288006930">+255 0743474432</a>
                                 </div>
                                 <div class="footer-widget__contact-form-box">
                                     <form class="footer-widget__contact-form mc-form" data-url="MC_FORM_URL"
@@ -35,8 +35,6 @@
                                     <h4 class="footer-widget__title">Links</h4>
                                 </div>
                                 <ul class="footer-widget__links-list list-unstyled">
-                                    <li><a href="about.html">About</a></li>
-                                    <li><a href="pricing-plans.html">Pricing Plans</a></li>
                                     <li><a href="promotions.html">Promotions</a></li>
                                     <li><a href="contact.html">Contact</a></li>
                                 </ul>
@@ -57,21 +55,40 @@
                         <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="400ms">
                             <div class="footer-widget__column footer-widget__social-box">
                                 <div class="site-footer__social">
-                                    <a href="#"><i class="fab fa-twitter"></i></a>
                                     <a href="#"><i class="fab fa-facebook"></i></a>
-                                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
                                     <a href="#"><i class="fab fa-instagram"></i></a>
                                 </div>
-                                <p>66 Broklyn Golden Street <br> New York. USA</p>
+                                <p> <br> Dar es salaam,Tanzania</p>
                             </div>
                         </div>
                     </div>
                 </div>
+                <footer class="footer bg-primary text-center py-4" style="background-color: var(--elixir-primary) !important;">
+    <div class="container">
+        <div class="row pt-5">
+            <div class="col-md-12 d-flex justify-content-between align-items-center">
+                <p id="bottom-text" class="mb-0" style="color: white !important;">
+                    &copy;<script>
+                        document.write(new Date().getFullYear());
+                    </script> Sally beauty & Spa.All Rights Reserved.
+                </p>
+                <div class="d-flex align-items-center">
+                    <span class="me-2" style="color: white !important;">Developed by </span>
+                    <a href="https://yana.africa" target="_blank" class="d-flex align-items-center">
+                        <img src="https://yana.africa/img/footer-logo.png" alt="Yana Africa Logo" style="height: 24px; padding-left:7px; vertical-align: middle; margin-top: -5px;">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+                      <!--  <p class="mb-0 text-white">&copy; 2026 Sally Cosmetics. All rights reserved.</p>
+                    </div>
                 <div class="site-footer__bottom">
                     <div class="row">
                         <div class="col-xl-12">
                             <div class="site-footer__bottom-inner">
-                                <p class="site-footer__bottom-text">© Copyright 2023 by <a href="#">mellis.com</a></p>
+                                <p class="site-footer__bottom-text">© Copyright 2026 by <a href="#">sally.com</a></p>
                                 <ul class="list-unstyled site-footer__bottom-menu">
                                     <li><a href="#">Help</a></li>
                                     <li><a href="#">Privacy Policy</a></li>

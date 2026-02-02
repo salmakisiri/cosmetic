@@ -12,24 +12,23 @@
                         <div class="services-one__single">
                             <div class="services-one__single-inner">
                                 <div class="services-one__shape-1">
-                                    <img src="assets/images/shapes/services-one-shape-1.png" alt="">
+                                    <img src="{{ asset('assets/images/shapes/services-one-shape-1.png') }}" alt="">
                                 </div>
                                 <div class="services-one__shape-2">
-                                    <img src="assets/images/shapes/services-one-shape-2.png" alt="">
+                                    <img src="{{ asset('assets/images/shapes/services-one-shape-2.png') }}" alt="">
                                 </div>
                                 <div class="services-one__img-box">
                                     <div class="services-one__img">
-                                        <img src="assets/images/services/services-1-1.jpg" alt="">
+                                        <img src="{{ asset('assets/images/services/services-1-1.jpg') }}" alt="">
                                     </div>
                                     <div class="services-one__icon">
                                         <span class="icon-facial-mask"></span>
                                     </div>
                                 </div>
-                                <h3 class="services-one__title"><a href="spa-facials.html">Facial Care</a></h3>
-                                <p class="services-one__text">I was impresed by the moling services, not lorem ipsum is
-                                    simply free text.</p>
+                                <h3 class="services-one__title"><a href="#">Facial Care</a></h3>
+                                <p class="services-one__text">Focuses on feeding the skinwith vitamins and moisture.</p>
                                 <div class="services-one__btn-box">
-                                    <a href="spa-facials.html" class="services-one__btn">Book now<i
+                                    <a href="#" class="services-one__btn">Book now<i
                                             class="icon-right-arrow"></i></a>
                                 </div>
                             </div>
@@ -41,24 +40,23 @@
                         <div class="services-one__single">
                             <div class="services-one__single-inner">
                                 <div class="services-one__shape-1">
-                                    <img src="assets/images/shapes/services-one-shape-1.png" alt="">
+                                    <img src="{{ asset('assets/images/shapes/services-one-shape-1.png') }}" alt="">
                                 </div>
                                 <div class="services-one__shape-2">
-                                    <img src="assets/images/shapes/services-one-shape-2.png" alt="">
+                                    <img src="{{ asset('assets/images/shapes/services-one-shape-2.png') }}" alt="">
                                 </div>
                                 <div class="services-one__img-box">
                                     <div class="services-one__img">
-                                        <img src="assets/images/services/services-1-2.jpg" alt="">
+                                        <img src="{{ asset('assets/images/services/services-1-2.jpg') }}" alt="">
                                     </div>
                                     <div class="services-one__icon">
                                         <span class="icon-massage"></span>
                                     </div>
                                 </div>
-                                <h3 class="services-one__title"><a href="massages.html">Massages</a></h3>
-                                <p class="services-one__text">I was impresed by the moling services, not lorem ipsum is
-                                    simply free text.</p>
+                                <h3 class="services-one__title"><a href="#">Massages</a></h3>
+                                <p class="services-one__text">where stress melts and calm takes over.</p>
                                 <div class="services-one__btn-box">
-                                    <a href="massages.html" class="services-one__btn">Book now<i
+                                    <a href="#" class="services-one__btn">Book now<i
                                             class="icon-right-arrow"></i></a>
                                 </div>
                             </div>
@@ -70,120 +68,32 @@
                         <div class="services-one__single">
                             <div class="services-one__single-inner">
                                 <div class="services-one__shape-1">
-                                    <img src="assets/images/shapes/services-one-shape-1.png" alt="">
+                                    <img src="#" alt="">
                                 </div>
                                 <div class="services-one__shape-2">
-                                    <img src="assets/images/shapes/services-one-shape-2.png" alt="">
+                                    <img src="{{ asset('assets/images/shapes/services-one-shape-2.png') }}" alt="">
                                 </div>
                                 <div class="services-one__img-box">
                                     <div class="services-one__img">
-                                        <img src="assets/images/services/services-1-3.jpg" alt="">
+                                        <img src="{{ asset('assets/images/services/services-1-3.jpg') }}" alt="">
                                     </div>
                                     <div class="services-one__icon">
                                         <span class="icon-lotus"></span>
                                     </div>
                                 </div>
-                                <h3 class="services-one__title"><a href="hydro-therapy.html">Hydro Therapy</a></h3>
-                                <p class="services-one__text">I was impresed by the moling services, not lorem ipsum is
-                                    simply free text.</p>
+                                <h3 class="services-one__title"><a href="#">Hydro Therapy</a></h3>
+                                <p class="services-one__text">Hydrotherapy for body balance and recovery.</p>
                                 <div class="services-one__btn-box">
-                                    <a href="hydro-therapy.html" class="services-one__btn">Book now<i
+                                    <a href="#" class="services-one__btn">Book now<i
                                             class="icon-right-arrow"></i></a>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <!--Services One Single End-->
-                    <!--Services One Single Start-->
-                    <div class="col-xl-4 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="400ms">
-                        <div class="services-one__single">
-                            <div class="services-one__single-inner">
-                                <div class="services-one__shape-1">
-                                    <img src="assets/images/shapes/services-one-shape-1.png" alt="">
-                                </div>
-                                <div class="services-one__shape-2">
-                                    <img src="assets/images/shapes/services-one-shape-2.png" alt="">
-                                </div>
-                                <div class="services-one__img-box">
-                                    <div class="services-one__img">
-                                        <img src="assets/images/services/services-1-4.jpg" alt="">
-                                    </div>
-                                    <div class="services-one__icon">
-                                        <span class="icon-stones"></span>
-                                    </div>
-                                </div>
-                                <h3 class="services-one__title"><a href="thermo-stone.html">Thermo Stone</a></h3>
-                                <p class="services-one__text">I was impresed by the moling services, not lorem ipsum is
-                                    simply free text.</p>
-                                <div class="services-one__btn-box">
-                                    <a href="thermo-stone.html" class="services-one__btn">Book now<i
-                                            class="icon-right-arrow"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--Services One Single End-->
-                    <!--Services One Single Start-->
-                    <div class="col-xl-4 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="500ms">
-                        <div class="services-one__single">
-                            <div class="services-one__single-inner">
-                                <div class="services-one__shape-1">
-                                    <img src="assets/images/shapes/services-one-shape-1.png" alt="">
-                                </div>
-                                <div class="services-one__shape-2">
-                                    <img src="assets/images/shapes/services-one-shape-2.png" alt="">
-                                </div>
-                                <div class="services-one__img-box">
-                                    <div class="services-one__img">
-                                        <img src="assets/images/services/services-1-5.jpg" alt="">
-                                    </div>
-                                    <div class="services-one__icon">
-                                        <span class="icon-aroma"></span>
-                                    </div>
-                                </div>
-                                <h3 class="services-one__title"><a href="salt-%26-aroma.html">Salt & Aroma</a></h3>
-                                <p class="services-one__text">I was impresed by the moling services, not lorem ipsum is
-                                    simply free text.</p>
-                                <div class="services-one__btn-box">
-                                    <a href="salt-%26-aroma.html" class="services-one__btn">Book now<i
-                                            class="icon-right-arrow"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--Services One Single End-->
-                    <!--Services One Single Start-->
-                    <div class="col-xl-4 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="600ms">
-                        <div class="services-one__single">
-                            <div class="services-one__single-inner">
-                                <div class="services-one__shape-1">
-                                    <img src="assets/images/shapes/services-one-shape-1.png" alt="">
-                                </div>
-                                <div class="services-one__shape-2">
-                                    <img src="assets/images/shapes/services-one-shape-2.png" alt="">
-                                </div>
-                                <div class="services-one__img-box">
-                                    <div class="services-one__img">
-                                        <img src="assets/images/services/services-1-6.jpg" alt="">
-                                    </div>
-                                    <div class="services-one__icon">
-                                        <span class="icon-herbs"></span>
-                                    </div>
-                                </div>
-                                <h3 class="services-one__title"><a href="body-treatments.html">Body Treatment</a></h3>
-                                <p class="services-one__text">I was impresed by the moling services, not lorem ipsum is
-                                    simply free text.</p>
-                                <div class="services-one__btn-box">
-                                    <a href="body-treatments.html" class="services-one__btn">Book now<i
-                                            class="icon-right-arrow"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!--Services One Single End-->
-                </div>
-            </div>
-        </section>
+
+
+
         <!--Services Page End-->
 
 @endsection
